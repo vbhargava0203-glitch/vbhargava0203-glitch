@@ -1,5 +1,6 @@
-<h1 align="center">Bhargava Vagathuri</h1>
-<p align="center"><b>Machine Learning · AI Engineering · Applied Research</b><br>B.Tech CSE student at Sai University, Chennai (2025–2029)</p>
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Bhargava Vagathuri: ML, AI engineering and applied research"></p>
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=800&color=58A6FF&center=true&vCenter=true&width=720&lines=I+stress-test+machine+learning+models;I+build+data+pipelines;I+turn+ideas+into+working+prototypes" alt="I stress-test machine learning models, build data pipelines and turn ideas into prototypes"></p>
 
 <p align="center">
   <a href="https://bhargavavagathuri.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
@@ -10,6 +11,8 @@
 
 ---
 
+<p align="center"><img src="assets/terminal.svg" width="100%" alt="Animated terminal introducing Bhargava"></p>
+
 ## About me
 
 I build reproducible ML experiments, predictive analytics applications and data pipelines, with a focus on model reliability and evaluation. I also enjoy web development, security fundamentals and interactive 3D.
@@ -19,9 +22,21 @@ I build reproducible ML experiments, predictive analytics applications and data 
 
 ## Tech stack
 
+<p align="center"><img src="assets/ticker.svg" width="100%" alt="Scrolling list of technologies"></p>
+
 <p><img src="https://skillicons.dev/icons?i=python,c,cpp,js,ts,pytorch,sklearn,postgres,mongodb,react,threejs,nodejs,flask,git,github&perline=8" alt="Python, C, C++, JavaScript, TypeScript, PyTorch, scikit-learn, PostgreSQL, MongoDB, React, Three.js, Node.js, Flask, Git, GitHub"></p>
 
 **ML and data:** uncertainty estimation, model calibration, Pandas, NumPy, ETL, Streamlit, Matplotlib, Power BI, n8n
+
+## How I test a model
+
+```mermaid
+flowchart LR
+  A[Image classifier] --> B[Add noise, blur, lighting shifts]
+  B --> C[Measure confidence and calibration]
+  C --> D[Check error detection]
+  D --> E[Log seeds and checkpoints]
+```
 
 ## Featured projects
 
@@ -53,3 +68,5 @@ I build reproducible ML experiments, predictive analytics applications and data 
     <img src="https://raw.githubusercontent.com/vbhargava0203-glitch/vbhargava0203-glitch/output/github-contribution-grid-snake.svg" alt="Contribution snake animation">
   </picture>
 </p>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0d1117,100:1f6feb&animation=twinkling" width="100%" alt=""></p>
